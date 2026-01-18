@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="1"
+    android:background="@color/green">
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/imageView"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_launcher"
+        android:layout_weight="0.33"
+        android:paddingTop="20dp"/>
+
+    <TextView android:text="Register Yourself" android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:id="@+id/tvRegister"
+        android:layout_gravity="center"
+        android:textSize="30dp"
+        android:paddingTop="30dp"
+        android:inputType="number"/>
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/etOTPotp"
+        android:layout_gravity="center_horizontal"
+        android:paddingTop="20dp"
+        android:hint="One Time Password"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:id="@+id/bOTPSubmit"
+        android:layout_gravity="center_horizontal"
+        android:textColor="@color/white"
+        android:background="@color/blue"
+        android:layout_marginTop="30dp"
+        android:padding="15dp"
+        android:textSize="20sp"/>
+
+
+</LinearLayout>

@@ -1,0 +1,74 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.w3axis.visionnotes.EditActivity">
+
+
+    <TextView android:text="Edit Your Details" android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:id="@+id/tvRegister"
+        android:layout_gravity="center"
+        android:textSize="30dp"
+        android:paddingTop="10dp"/>
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:id="@+id/etEditName"
+        android:layout_gravity="center_horizontal"
+        android:paddingTop="110dp"
+        android:hint="Full Name*"/>
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/etEditPhNum"
+        android:layout_gravity="center_horizontal"
+        android:paddingTop="20dp"
+        android:hint="Phone Number*"
+        android:inputType="number"
+        android:maxLength="10"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textEmailAddress"
+        android:id="@+id/etEditEmail"
+        android:layout_gravity="center_horizontal"
+        android:paddingTop="20dp"
+        android:hint="Email"/>
+
+
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/rgEditClass">
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="11th Class"
+            android:id="@+id/rbEdit11" />
+        <RadioButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12th Class"
+            android:id="@+id/rbEdit12"/>
+    </RadioGroup>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:id="@+id/bEditSubmit"
+        android:layout_gravity="center_horizontal" />
+
+
+</LinearLayout>

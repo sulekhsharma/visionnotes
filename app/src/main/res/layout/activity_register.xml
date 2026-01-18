@@ -1,0 +1,146 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="1"
+    android:background="@color/green">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="10dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:weightSum="1">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal">
+                <ImageView
+                    android:layout_width="200dp"
+                    android:layout_height="200dp"
+                    android:id="@+id/imageView"
+                    android:layout_alignParentLeft="true"
+                    android:layout_alignParentStart="true"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_launcher"
+                    android:paddingTop="20dp" />
+
+                <Button
+                    style="?android:attr/buttonStyleSmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Upload"
+                    android:id="@+id/bRegUpload"
+                    android:layout_gravity="bottom"
+                    android:textColor="@color/white"
+                    android:background="@color/blue"/>
+            </LinearLayout>
+
+            <TextView android:text="Register Yourself" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:id="@+id/tvRegister"
+                android:layout_gravity="center"
+                android:textSize="30dp"
+                android:paddingTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:text="* fields are mandatory"
+                android:id="@+id/textView2"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:id="@+id/etRegName"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="Full Name*"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:id="@+id/etRegUserName"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="username*"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/etRegPhNum"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="Phone Number*"
+                android:inputType="number"
+                android:maxLength="10"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textEmailAddress"
+                android:id="@+id/etRegEmail"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="Email"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:id="@+id/etRegPassword"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="Password*"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPassword"
+                android:id="@+id/etRegRePassword"
+                android:layout_gravity="center_horizontal"
+                android:paddingTop="20dp"
+                android:hint="Confirm Password*"/>
+
+            <RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rgRegClass">
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="11th Class"
+                    android:id="@+id/rb11"
+                    android:enabled="true"
+                    android:checked="true" />
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="12th Class"
+                    android:id="@+id/rb12"/>
+            </RadioGroup>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Register"
+                android:id="@+id/bRegRegister"
+                android:layout_gravity="center_horizontal"
+                android:textColor="@color/white"
+                android:background="@color/blue"
+                android:layout_marginTop="30dp"
+                android:padding="15dp"
+                android:textSize="20sp"/>
+            </LinearLayout>
+
+        </ScrollView>
+
+
+</LinearLayout>
